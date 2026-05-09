@@ -5,7 +5,9 @@ import styles from "./Hero.module.scss";
 
 export function Hero() {
   const exp = useExperienceDuration();
-  const summaryText = `${profile.summaryHead}${exp.yearsDecimal} years${profile.summaryTail}`;
+  const summaryText = profile.summaryTemplate
+  .replace("{totalExp}", exp.yearsDecimal)
+  .replace("{reactExp}", exp.reactYearsDecimal);
 
   return (
     <Section as="div" className={styles.wrap}>

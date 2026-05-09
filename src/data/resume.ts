@@ -24,6 +24,8 @@ export const profile = {
   summaryHead: "Software Engineer with ",
   summaryTail:
     " of experience, specializing in React. I build user-friendly interfaces and seamless experiences with TypeScript, JavaScript, and Agile delivery—focused on clean code, collaboration, and scalable products.",
+  summaryTemplate:
+    "Software Engineer with {totalExp} years of professional experience, including {reactExp} years specializing in React development. I build user-friendly interfaces and seamless experiences using TypeScript, JavaScript, and Agile delivery practices—focused on clean code, collaboration, performance, and scalable product engineering.",
 }
 
 export const skills = [
