@@ -37,7 +37,7 @@ This portfolio showcases professional experience, projects, skills, education, a
 
 ## Project Structure
 
-```bash
+``bash
 src/
 │
 ├── components/        # Reusable UI components
