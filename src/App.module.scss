@@ -1,0 +1,18 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.gradient {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: var(--gradient-hero);
+}
+
+.main {
+  position: relative;
+  z-index: 1;
+}

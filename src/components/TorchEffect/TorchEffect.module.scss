@@ -1,0 +1,40 @@
+.spotlight {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 1;
+  --spotlight-x: 50vw;
+  --spotlight-y: 35vh;
+}
+
+.dark {
+  background: radial-gradient(
+    680px circle at var(--spotlight-x) var(--spotlight-y),
+    rgba(224, 251, 252, 0.14) 0%,
+    rgba(129, 178, 154, 0.08) 16%,
+    rgba(61, 90, 128, 0.04) 28%,
+    rgba(15, 18, 24, 0) 48%
+  );
+}
+
+.light {
+  background: radial-gradient(
+    600px circle at var(--spotlight-x) var(--spotlight-y),
+    rgba(255, 255, 255, 0.75) 0%,
+    rgba(196, 92, 62, 0.09) 20%,
+    rgba(244, 241, 236, 0) 46%
+  );
+}
+
+@media (pointer: coarse) {
+  .spotlight {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spotlight {
+    display: none;
+  }
+}

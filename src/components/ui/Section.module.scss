@@ -1,0 +1,8 @@
+.section {
+  padding: clamp(3rem, 8vw, 5.5rem) 0;
+}
+
+.inner {
+  width: min(1120px, 100% - 2.5rem);
+  margin-inline: auto;
+}
